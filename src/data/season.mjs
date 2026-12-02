@@ -29,11 +29,11 @@ export const SEASON = {
 // yoga-holiday-prices.json.
 //
 // `window` is the guest-facing pill label and must describe the same dates
-// as SEASON_RULES below — note Mid excludes 15 Dec – 15 Jan, which is closed
+// as SEASON_RULES below — note Mid excludes 27 Dec – 5 Jan, which is closed
 // rather than sold, so no date is claimed by two pills.
 export const SEASONS = /** @type {const} */ ([
-  { id: "low", label: "Low", window: "April" },
-  { id: "mid", label: "Mid", window: "15 Nov - 14 Dec · 16 Jan - Mar" },
+  { id: "low", label: "Low", window: "16 Mar - Apr" },
+  { id: "mid", label: "Mid", window: "15 Nov - 26 Dec · 6 Jan - 15 Mar" },
   // { id: "high", label: "High", window: "15 Dec - 15 Jan" }, // We don't offer yoga holidays during high season
 ]);
 
@@ -65,10 +65,10 @@ export const DEFAULT_SEASON_ID = DEFAULT_SEASON.id;
 // 15 Dec – 15 Jan, unless a closure claims those dates first).
 // getAvailableDates() fails the build if a day is covered by no rule at all.
 export const SEASON_RULES = [
-  { season: null, from: "12-15", to: "01-15" }, // not sold — see SEASONS
+  { season: null, from: "12-27", to: "01-05" }, // not sold — see SEASONS
   { season: "mid", from: "11-15", to: "02-29" },
-  { season: "mid", from: "03-01", to: "03-31" },
-  { season: "low", from: "04-01", to: "04-30" },
+  { season: "mid", from: "03-01", to: "03-15" },
+  { season: "low", from: "03-16", to: "04-30" },
 ];
 
 // "MM-DD" → comparable month/day ordinal, parsed once at module load.

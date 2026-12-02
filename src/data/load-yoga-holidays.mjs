@@ -221,7 +221,7 @@ function getAvailableDates() {
 
 /**
  * The available dates as one guest-facing sentence fragment ("15 November –
- * 14 December 2026 and 16 January – 30 April 2027"). Derived rather than
+ * 26 December 2026 and 6 January – 30 April 2027"). Derived rather than
  * authored so adding a closure can never leave the page advertising dates
  * we do not sell.
  */
