@@ -302,7 +302,7 @@ function buildSchema(holidays) {
     "@type": "Product",
     name: "LUMA Goa Yoga Holidays",
     description:
-      "Yoga holidays in Palolem, South Goa: a boutique A-frame hut with unlimited daily yoga, plant-based breakfast and Ayurvedic massage included.",
+      "Yoga holidays in Palolem, South Goa: a boutique A-frame hut with yoga twice per day, plant-based breakfast and Ayurvedic massage included.",
     url: `${SITE_URL}/yoga-holidays`,
     image: `${SITE_URL}/img/yoga-holidays-hero.jpg`,
     brand: seller,
