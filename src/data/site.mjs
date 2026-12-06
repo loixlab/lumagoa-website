@@ -31,7 +31,7 @@ export function waHref(message) {
 // schedule sheet is compared against (src/data/load-yoga-schedule.mjs shows
 // a price on the card only when it differs) and the JSON-LD Event offer of
 // every class without one.
-export const PRICES = { soundBath: 1200, dropIn: 600 };
+export const PRICES = { soundBath: 1000, dropIn: 600 };
 
 /** EJS locals injected into every page. */
 export const sitePageData = {
